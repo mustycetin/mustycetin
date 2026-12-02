@@ -118,6 +118,29 @@
   };
   const fromHash=()=>{const id=location.hash.replace('#app-','');const i=panels.findIndex(p=>p.id===id);if(i>=0)select(i);};
   collection.classList.add('tabbed');collection.querySelector('.product-grid')?.remove();select(0);fromHash();window.addEventListener('hashchange',fromHash);
+  // Repeat the subtle discovery cue whenever the mobile rail re-enters view.
+  const hint=document.createElement('p');hint.className='tabs-swipe-hint';
+  hint.dataset.en='Swipe to explore the apps';hint.dataset.tr='Uygulamaları keşfetmek için yana kaydır';
+  const updateHint=()=>{hint.textContent=document.documentElement.lang==='tr'?hint.dataset.tr:hint.dataset.en;};
+  updateHint();tabs.before(hint);
+  new MutationObserver(updateHint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  const mobile=matchMedia('(max-width: 650px)');let armed=true;
+  const stopCue=()=>tabs.classList.remove('tabs-nudge');
+  const observer=new IntersectionObserver(entries=>{
+    const entry=entries[0];
+    if(!entry.isIntersecting){armed=true;stopCue();return;}
+    if(entry.intersectionRatio<.65||!armed)return;
+    armed=false;
+    if(mobile.matches&&tabs.scrollWidth>tabs.clientWidth&&!document.body.classList.contains('motion-paused')){
+      stopCue();void tabs.offsetWidth;tabs.classList.add('tabs-nudge');
+    }
+  },{threshold:[0,.65],rootMargin:'-90px 0px -24px 0px'});
+  observer.observe(tabs);
+  tabs.addEventListener('animationend',stopCue);
+  tabs.addEventListener('pointerdown',stopCue,{passive:true});
+  tabs.addEventListener('keydown',stopCue);
+  mobile.addEventListener('change',()=>{armed=true;stopCue();});
+
 })();
 
 // The original AstroCut vector, with independent pupil tracking. Never intercepts input.
