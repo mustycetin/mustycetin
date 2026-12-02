@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none">
+  <title>AstroCut base down animation frame 0 - brace</title>
+  <desc>Designed vector motion frame derived from the approved directional master.</desc>
+  <defs>
+    <linearGradient id="suit_primary_gradient" x1="112" y1="40" x2="193" y2="289" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffdf0"/><stop offset="0.48" stop-color="#eadcc3"/><stop offset="1" stop-color="#ba906e"/>
+    </linearGradient>
+    <linearGradient id="suit_shadow_gradient" x1="99" y1="190" x2="203" y2="281" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9bea0"/><stop offset="1" stop-color="#82635c"/>
+    </linearGradient>
+    <linearGradient id="accent_gradient" x1="117" y1="36" x2="190" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffc629"/><stop offset="0.5" stop-color="#ff7900"/><stop offset="1" stop-color="#b83400"/>
+    </linearGradient>
+    <linearGradient id="metal_gradient" x1="87" y1="94" x2="231" y2="283" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#73798d"/><stop offset="0.46" stop-color="#343644"/><stop offset="1" stop-color="#151620"/>
+    </linearGradient>
+    <radialGradient id="visor_gradient" cx="0" cy="0" r="1" gradientTransform="translate(124 96) rotate(58) scale(120 143)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aef4ff"/><stop offset="0.22" stop-color="#4a9ec6"/><stop offset="0.65" stop-color="#203f6c"/><stop offset="1" stop-color="#0c1931"/>
+    </radialGradient>
+    <linearGradient id="skin_gradient" x1="136" y1="103" x2="163" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd0a2"/><stop offset="1" stop-color="#d87451"/>
+    </linearGradient>
+    <radialGradient id="emissive_gradient" cx="0" cy="0" r="1" gradientTransform="translate(161 222) rotate(90) scale(25 32)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#efffff"/><stop offset="0.28" stop-color="#4df0ff"/><stop offset="1" stop-color="#087fc4"/>
+    </radialGradient>
+    <linearGradient id="blade_gradient" x1="269" y1="61" x2="269" y2="151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4ffff"/><stop offset="0.26" stop-color="#72f5ff"/><stop offset="0.7" stop-color="#00c9ed"/><stop offset="1" stop-color="#0877c8"/>
+    </linearGradient>
+    <clipPath id="visor_clip"><path d="M82 117C86 77 115 57 157 57C201 57 229 80 232 119V145C227 179 201 194 157 194C112 194 86 177 81 145Z"/></clipPath>
+  </defs>
+  <g id="animation_pose" transform="translate(0 -1) rotate(-0.6 160 160)">
+
+  <g id="guides" opacity="0" pointer-events="none">
+    <rect id="safe_area" x="18" y="18" width="284" height="284" stroke="#ff00ff"/>
+    <circle id="hit_reference" cx="160" cy="160" r="18" stroke="#ff0000"/>
+    <path id="center_axes" d="M160 0V320M0 160H320" stroke="#00ff00"/>
+  </g>
+
+  <!-- Optional motion effects stay fully inside the export canvas. -->
+  <g id="fx_back" opacity="0">
+    <path d="M125 284C120 291 121 296 125 299C129 296 131 291 129 284Z" fill="#24dcff"/>
+    <path d="M190 284C186 291 187 296 191 299C195 296 197 291 195 284Z" fill="#24dcff"/>
+  </g>
+
+  <g id="backpack_antenna" transform="translate(160 150) translate(0 -14) scale(0.9) translate(-160 -150)" stroke-linecap="round" stroke-linejoin="round">
+    <path id="backpack" d="M76 165C59 170 51 190 55 218L61 244C64 256 73 263 84 259L98 247L97 180C92 170 85 165 76 165Z" fill="url(#metal_gradient)" stroke="#191923" stroke-width="5"/>
+    <path d="M64 187C65 178 71 174 80 175C87 178 89 187 88 204L87 230C85 242 78 248 69 244C64 239 62 229 62 215Z" fill="url(#suit_primary_gradient)" stroke="#382e34" stroke-width="4"/>
+    <path id="antenna_stem" d="M78 92C72 81 69 65 70 50" stroke="#282a36" stroke-width="7"/>
+    <path d="M78 91C73 78 72 64 73 51" stroke="#8b8f9b" stroke-width="2"/>
+    <circle id="antenna_tip" cx="73" cy="43" r="8" fill="url(#accent_gradient)" stroke="#2b2027" stroke-width="4"/>
+    <circle cx="71" cy="41" r="2.3" fill="#fff3a7"/>
+  </g>
+
+  <g id="legs_boots" transform="translate(0 -5) translate(160 262) translate(0 6) translate(-160 -262)" stroke-linejoin="round">
+    <g id="leg_left" transform="translate(124 252) translate(-20 0) rotate(-24) scale(1.3 0.72) translate(-124 -252) rotate(5 124 254)">
+      <path d="M108 250C102 261 101 275 105 285C113 291 130 292 140 285L141 251Z" fill="url(#suit_primary_gradient)" stroke="#342b32" stroke-width="5"/>
+      <path d="M105 270C115 273 130 273 140 270" stroke="#ff7900" stroke-width="4" stroke-linecap="round"/>
+      <path d="M104 278C94 284 91 294 97 300C105 304 132 304 144 301L143 281C130 276 115 275 104 278Z" fill="url(#metal_gradient)" stroke="#191923" stroke-width="5"/>
+      <path d="M99 299C112 301 132 301 143 298" stroke="#ff7900" stroke-width="4" stroke-linecap="round"/>
+      <path d="M107 285C115 281 129 282 136 287" stroke="#9ca0ac" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="leg_right" transform="translate(196 252) translate(20 0) rotate(24) scale(1.3 0.72) translate(-196 -252) rotate(-5 196 254)">
+      <path d="M178 251L179 285C189 292 206 291 214 285C218 275 217 261 211 250Z" fill="url(#suit_primary_gradient)" stroke="#342b32" stroke-width="5"/>
+      <path d="M179 270C189 273 204 273 215 270" stroke="#ff7900" stroke-width="4" stroke-linecap="round"/>
+      <path d="M178 281L177 301C189 304 216 304 224 300C230 294 227 284 216 278C205 275 191 276 178 281Z" fill="url(#metal_gradient)" stroke="#191923" stroke-width="5"/>
+      <path d="M178 298C190 301 210 301 223 299" stroke="#ff7900" stroke-width="4" stroke-linecap="round"/>
+      <path d="M185 287C192 282 206 281 214 285" stroke="#9ca0ac" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="torso_suit" transform="translate(160 235) translate(0 14) scale(1.03 0.82) translate(-160 -235)" stroke-linejoin="round">
+    <path id="suit_shadow" d="M94 188C82 208 84 244 100 263C116 282 199 283 217 263C233 244 235 207 222 188C192 177 124 177 94 188Z" fill="url(#suit_shadow_gradient)" stroke="#2e2730" stroke-width="6"/>
+    <path id="suit_primary" d="M102 191C93 210 95 238 108 253C123 269 193 269 208 253C221 238 223 209 214 191C186 183 129 183 102 191Z" fill="url(#suit_primary_gradient)" stroke="#56413d" stroke-width="3.5"/>
+    <path id="suit_secondary" d="M119 199C139 193 181 193 201 199L199 248C178 256 139 256 117 248Z" fill="#f2e7d2" stroke="#5d4741" stroke-width="3.5"/>
+    <path id="accent_orange" d="M102 193C111 203 121 208 132 211M214 193C205 203 196 208 185 211M108 250C133 259 184 259 208 250" stroke="url(#accent_gradient)" stroke-width="6" stroke-linecap="round"/>
+    <g id="chest_console">
+      <path d="M132 204C144 201 177 201 188 204L186 246C175 250 145 250 134 246Z" fill="#d7c3a7" stroke="#342d34" stroke-width="3.5"/>
+      <rect x="145" y="211" width="30" height="23" rx="5" fill="url(#emissive_gradient)" stroke="#293046" stroke-width="3"/>
+      <path d="M152 213V232M160 213V232M168 213V232M147 220H173M147 227H173" stroke="#e5ffff" stroke-width="1.2" opacity="0.75"/>
+      <circle cx="124" cy="215" r="4.5" fill="#61d65a" stroke="#26302d" stroke-width="2.5"/>
+      <circle cx="196" cy="217" r="7" fill="url(#accent_gradient)" stroke="#4a2421" stroke-width="3"/>
+      <path d="M122 230H130M122 236H130" stroke="#41434e" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="147" cy="242" r="2.2" fill="#44eaff"/><circle cx="157" cy="242" r="2.2" fill="#ffd13d"/><circle cx="167" cy="242" r="2.2" fill="#ff7a00"/>
+    </g>
+  </g>
+
+  <g id="arms_gloves" transform="translate(160 194) translate(0 14) scale(1.08 0.93) translate(-160 -194)" stroke-linejoin="round" stroke-linecap="round">
+    <g id="arm_left" transform="rotate(-7 101 194)">
+      <path d="M101 193C82 188 67 201 62 220C57 239 64 256 78 263C88 260 96 251 102 239Z" fill="url(#suit_primary_gradient)" stroke="#302831" stroke-width="5"/>
+      <path d="M69 213C77 213 87 218 94 226M66 224C77 224 87 230 94 238" stroke="#fff8e7" stroke-width="3.5" opacity="0.82"/>
+      <path d="M65 245C53 249 51 262 57 274C63 285 78 290 88 281C96 274 97 259 87 249C80 244 72 242 65 245Z" fill="url(#metal_gradient)" stroke="#181922" stroke-width="5"/>
+      <path d="M60 255C69 258 78 265 84 273M68 248C78 252 87 260 91 268" stroke="#828694" stroke-width="3"/>
+    </g>
+    <g id="arm_right" transform="rotate(4 219 194)">
+      <path d="M214 193C232 188 247 200 252 218C257 237 250 253 237 260C226 257 219 248 213 237Z" fill="url(#suit_primary_gradient)" stroke="#302831" stroke-width="5"/>
+      <path d="M222 205C231 205 240 212 245 223M219 217C230 216 241 224 247 235" stroke="#fff8e7" stroke-width="3.5" opacity="0.82"/>
+      <path d="M235 213C242 203 257 202 266 211C275 221 272 239 260 247C248 252 235 245 231 233C229 225 230 219 235 213Z" fill="url(#metal_gradient)" stroke="#181922" stroke-width="5"/>
+      <path d="M240 214C248 218 256 226 261 235M248 209C257 214 264 221 267 229" stroke="#828694" stroke-width="3"/>
+    </g>
+  </g>
+
+  <g id="helmet" transform="translate(157 120) translate(0 28) scale(1.13) translate(-157 -120)" stroke-linejoin="round">
+    <path id="helmet_shell" d="M67 112C69 62 104 29 156 28C210 28 245 61 247 112L246 154C244 190 211 209 157 209C102 209 69 190 66 154Z" fill="url(#suit_primary_gradient)" stroke="#29212b" stroke-width="7"/>
+    <path d="M108 42L116 25C136 20 177 20 198 25L207 43C184 35 132 35 108 42Z" fill="url(#accent_gradient)" stroke="#412526" stroke-width="4"/>
+    <rect x="136" y="26" width="42" height="15" rx="7.5" fill="#2d303e" stroke="#191923" stroke-width="3.5"/>
+    <rect x="144" y="31" width="26" height="5" rx="2.5" fill="url(#emissive_gradient)"/>
+    <path d="M91 61C111 42 133 37 157 37" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.78"/>
+    <path d="M81 83L91 76M225 77L235 85" stroke="#49424a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M83 82L89 88M229 82L235 88" stroke="#181922" stroke-width="3"/>
+    <ellipse cx="77" cy="124" rx="15" ry="22" fill="#ddd1b9" stroke="#302832" stroke-width="5"/>
+    <ellipse cx="77" cy="124" rx="8" ry="14" fill="url(#accent_gradient)" stroke="#542e2b" stroke-width="3"/>
+    <ellipse cx="237" cy="124" rx="15" ry="22" fill="#ddd1b9" stroke="#302832" stroke-width="5"/>
+    <ellipse cx="237" cy="124" rx="8" ry="14" fill="url(#accent_gradient)" stroke="#542e2b" stroke-width="3"/>
+    <path d="M79 171C101 198 212 199 236 170" stroke="#fffdf0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M85 182C114 205 202 206 230 182" stroke="#41414a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M109 190C135 198 181 199 207 190" stroke="#a48c78" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="111" cy="190" r="2.6" fill="#171722"/><circle cx="203" cy="191" r="2.6" fill="#171722"/>
+  </g>
+
+  <g id="face_visor" transform="translate(157 120) translate(0 28) scale(1.13) translate(-157 -120)">
+    <path id="visor_glass" d="M82 117C86 77 115 57 157 57C201 57 229 80 232 119V145C227 179 201 194 157 194C112 194 86 177 81 145Z" fill="url(#visor_gradient)" stroke="#171824" stroke-width="6" stroke-linejoin="round"/>
+    <g id="identity_locked" transform="translate(157 143) scale(1 0.96) translate(-157 -143)" clip-path="url(#visor_clip)">
+      <path id="face" d="M104 143C105 113 127 95 157 95C190 95 211 116 211 146C209 172 190 187 157 188C124 187 105 170 104 143Z" fill="url(#skin_gradient)" stroke="#914436" stroke-width="3"/>
+      <path d="M121 116C129 108 140 108 148 115M165 115C174 107 186 109 193 117" stroke="#6b321f" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="136" cy="134" rx="17" ry="21" fill="#fffdf2" stroke="#a45849" stroke-width="3"/>
+      <ellipse cx="177" cy="136" rx="14" ry="18" fill="#fffdf2" stroke="#a45849" stroke-width="3"/>
+      <g class="astro-pupils"><circle cx="142" cy="138" r="5" fill="#15141a"/><circle cx="173" cy="139" r="4.5" fill="#15141a"/>
+      <circle cx="140.5" cy="136.5" r="1.7" fill="#fff"/><circle cx="171.5" cy="137.5" r="1.5" fill="#fff"/></g>
+      <path d="M120 157C139 178 179 179 198 156C179 164 139 164 120 157Z" fill="#5e1d25" stroke="#742a2b" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M133 166C148 175 172 175 186 166" stroke="#df4a4c" stroke-width="5" stroke-linecap="round"/>
+      <path d="M151 159H165V171H151Z" fill="#fffdf2" stroke="#d0ac8e" stroke-width="2"/>
+      <path d="M157.5 160V170" stroke="#d2b9a4" stroke-width="1.4"/>
+    </g>
+    <path d="M102 90C118 69 149 64 179 69" stroke="#d9fbff" stroke-width="9" stroke-linecap="round" opacity="0.82"/>
+    <path d="M95 105C97 99 99 95 102 91" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity="0.95"/>
+    <circle cx="215" cy="101" r="3.5" fill="#efffff" opacity="0.75"/>
+  </g>
+
+  <g id="cutter_cable" transform="translate(160 200) translate(0 14) scale(1.03) translate(-160 -200)" stroke-linecap="round">
+    <path d="M201 207C216 219 216 244 207 254C196 267 221 279 242 254" stroke="#171722" stroke-width="10"/>
+    <path d="M201 207C216 219 216 244 207 254C196 267 221 279 242 254" stroke="#666977" stroke-width="2.5" stroke-dasharray="3 5"/>
+  </g>
+
+  <g id="cutter_body" transform="translate(160 200) translate(0 14) scale(1.03) translate(-160 -200)" stroke-linejoin="round">
+    <path d="M247 203C244 181 241 157 244 134L252 115C259 108 275 109 281 118C285 145 288 178 285 203L274 220C265 225 253 219 247 203Z" fill="url(#suit_primary_gradient)" stroke="#24202a" stroke-width="5"/>
+    <path d="M250 142C257 136 274 136 282 142" stroke="#c5ae92" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="263" cy="171" r="10" fill="url(#accent_gradient)" stroke="#542c2a" stroke-width="3.5"/>
+    <path d="M252 193C260 188 276 190 282 196L278 209C268 213 256 210 251 204Z" fill="#31333f" stroke="#171722" stroke-width="3"/>
+    <path d="M258 197H275M257 202H272" stroke="#49eaff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M274 147C279 145 284 149 284 155V169C281 173 276 173 273 169Z" fill="#363846" stroke="#171722" stroke-width="3"/>
+    <circle cx="279" cy="153" r="2.3" fill="#72f7ff"/><circle cx="279" cy="164" r="2.3" fill="#ff9b18"/>
+  </g>
+
+  <g id="cutter_blade" transform="translate(160 200) translate(0 14) scale(1.03) translate(-160 -200)" stroke-linejoin="round">
+    <path d="M252 128C250 102 257 73 271 55C283 75 284 104 276 130C269 134 259 133 252 128Z" fill="#19dfff" opacity="0.28"/>
+    <path d="M257 127C256 103 261 78 270 61C278 80 279 104 272 128C268 131 262 131 257 127Z" fill="url(#blade_gradient)" stroke="#0b477a" stroke-width="3.5"/>
+    <path d="M269 66C272 85 270 106 265 122" stroke="#f5ffff" stroke-width="3.5" stroke-linecap="round" opacity="0.92"/>
+  </g>
+
+  <g id="fx_front" stroke-linecap="round">
+    <circle cx="284" cy="74" r="2.5" fill="#5ef5ff"/><circle cx="290" cy="92" r="1.8" fill="#5ef5ff"/>
+    <path d="M286 62L291 56M289 67L296 65" stroke="#71f6ff" stroke-width="2.5"/>
+  </g>
+
+  <g id="outline_highlights" transform="translate(160 200) translate(0 12) scale(1.03 0.9) translate(-160 -200)" opacity="0.68" stroke-linecap="round">
+    <path d="M89 69C107 46 133 39 157 39" stroke="#fff" stroke-width="3.5"/>
+    <path d="M111 202C118 196 124 194 132 193" stroke="#fff" stroke-width="2.8"/>
+    <path d="M111 259C129 265 147 266 160 266" stroke="#fff3d5" stroke-width="2"/>
+  </g>
+
+  <g id="anchors" opacity="0" pointer-events="none">
+    <circle id="anchor_cell_center" cx="160" cy="160" r="2"/>
+    <circle id="anchor_visual_center" cx="160" cy="165" r="2"/>
+    <circle id="anchor_helmet" cx="157" cy="116" r="2"/>
+    <circle id="anchor_face" cx="157" cy="143" r="2"/>
+    <circle id="anchor_hand_grip" cx="247" cy="221" r="2"/>
+    <circle id="anchor_cutter_tip" cx="271" cy="55" r="2"/>
+    <circle id="anchor_thruster_left" cx="125" cy="279" r="2"/>
+    <circle id="anchor_thruster_right" cx="191" cy="279" r="2"/>
+    <circle id="anchor_feet" cx="160" cy="297" r="2"/>
+  </g>
+    <g id="frame_fx" transform="translate(0 340) scale(1 -1)" opacity="0.59" stroke-linejoin="round">
+      <path d="M116 274C109 283 111 280 124 285C136 278 137 284 130 274Z" fill="#ff7900"/>
+      <path d="M181 274C174 283 176 280 189 285C201 278 202 284 195 274Z" fill="#ff7900"/>
+      <path d="M119 276C116 284 118 280 124 284C130 279 132 284 128 276Z" fill="#71f4ff"/>
+      <path d="M184 276C181 284 183 280 189 284C195 279 197 284 193 276Z" fill="#71f4ff"/>
+      <circle cx="108" cy="283" r="1.2" fill="#ffc629"/>
+      <circle cx="203" cy="280" r="1.0" fill="#4df0ff"/>
+    </g>
+    <g id="frame_expression" clip-path="url(#visor_clip)" fill="none" stroke="#6b321f" stroke-width="5.5" stroke-linecap="round">
+      <path d="M119 116L145 124"/><path d="M169 124L195 116"/>
+    </g>
+  </g>
+</svg>
